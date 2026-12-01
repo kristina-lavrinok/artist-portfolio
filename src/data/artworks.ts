@@ -33,7 +33,7 @@ export const artworks: Artwork[] = [
       "/artworks/dreams/Dreams.jpg"
     ],
     year: "2026",
-    medium: "Oil on canvas 41 x 36 in",
+    medium: "Oil on canvas 22 x 22 in",
     status: "available"
   },
   {
