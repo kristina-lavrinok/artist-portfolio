@@ -10,6 +10,44 @@ export interface Artwork {
 
 export const artworks: Artwork[] = [
   {
+    id: 14,
+    title: "Watering the Summer Garden",
+    description: "",
+    imageUrls: [
+      "/artworks/watering_the_summer_garden/Watering the Summer Garden.jpg",
+      "/artworks/watering_the_summer_garden/Watering the Summer Garden closeup 1.jpg",
+      "/artworks/watering_the_summer_garden/Watering the Summer Garden closeup 2.jpg",
+      "/artworks/watering_the_summer_garden/Watering the Summer Garden closeup 3.jpg",
+      "/artworks/watering_the_summer_garden/Watering the Summer Garden closeup 4.jpg",
+      "/artworks/watering_the_summer_garden/Watering the Summer Garden closeup 5.jpg",
+    ],
+    year: "2026",
+    medium: "Oil on canvas 24 x 24 in",
+    status: "available"
+  },
+  {
+    id: 12,
+    title: "Dreams",
+    description: "",
+    imageUrls: [
+      "/artworks/dreams/Dreams.jpg"
+    ],
+    year: "2026",
+    medium: "Oil on canvas 41 x 36 in",
+    status: "available"
+  },
+  {
+    id: 13,
+    title: "Night, Dreaming Dreams",
+    description: "",
+    imageUrls: [
+      "/artworks/night_dreaming_dreams/Night Dreaming Dreams.jpg"
+    ],
+    year: "2026",
+    medium: "Oil on canvas 40 x 26 in",
+    status: "available"
+  },
+  {
     id: 1,
     title: "Grasshopper",
     description: "",
@@ -155,28 +193,6 @@ export const artworks: Artwork[] = [
     ],
     year: "2026",
     medium: "Watercolor on paper 15 x 11 in",
-    status: "available"
-  },
-  {
-    id: 12,
-    title: "Dreams",
-    description: "",
-    imageUrls: [
-      "/artworks/dreams/Dreams.jpg"
-    ],
-    year: "2026",
-    medium: "Oil on canvas 41 x 36 in",
-    status: "available"
-  },
-  {
-    id: 13,
-    title: "Night, Dreaming Dreams",
-    description: "",
-    imageUrls: [
-      "/artworks/night_dreaming_dreams/Night Dreaming Dreams.jpg"
-    ],
-    year: "2026",
-    medium: "Oil on canvas 40 x 26 in",
     status: "available"
   }
 ];
