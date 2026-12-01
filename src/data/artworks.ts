@@ -154,7 +154,29 @@ export const artworks: Artwork[] = [
       "/artworks/watercolor/Watercolor 5.jpg",
     ],
     year: "2026",
-    medium: "Watercolor on paper",
+    medium: "Watercolor on paper 15 x 11 in",
+    status: "available"
+  },
+  {
+    id: 12,
+    title: "Dreams",
+    description: "",
+    imageUrls: [
+      "/artworks/dreams/Dreams.jpg"
+    ],
+    year: "2026",
+    medium: "Oil on canvas 41 x 36 in",
+    status: "available"
+  },
+  {
+    id: 13,
+    title: "Night, Dreaming Dreams",
+    description: "",
+    imageUrls: [
+      "/artworks/night_dreaming_dreams/Night Dreaming Dreams.jpg"
+    ],
+    year: "2026",
+    medium: "Oil on canvas 40 x 26 in",
     status: "available"
   }
 ];
