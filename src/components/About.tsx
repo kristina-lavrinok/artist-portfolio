@@ -23,7 +23,7 @@ export default function About({ sidebarOpen }: AboutProps) {
         <div className="max-w-3xl mx-auto">
           {/* Artist Photo */}
           <div className="mb-12">
-            <div className="relative max-w-md">
+<div className="relative w-full">
               <img
                 src={`${import.meta.env.BASE_URL}about/about.jpg`}
                 alt="Kristina Lavrinok"
