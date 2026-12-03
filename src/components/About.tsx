@@ -100,7 +100,7 @@ export default function About({ sidebarOpen }: AboutProps) {
             <h3 className="text-base font-bold text-gray-900 uppercase tracking-wide mb-6">Exhibitions & Shows</h3>
             <div className="space-y-4">
               <div>
-                <h4 className="text-base font-light text-gray-900">Spring Undergraduate Exhibition (upcoming)</h4>
+                <h4 className="text-base font-light text-gray-900">Spring Undergraduate Exhibition</h4>
                 <p className="text-xs text-gray-600">SAIC Galleries, 33 E. Washington St., Chicago</p>
                 <p className="text-xs text-gray-500">2026</p>
               </div>
