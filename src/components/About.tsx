@@ -105,6 +105,11 @@ export default function About({ sidebarOpen }: AboutProps) {
                 <p className="text-xs text-gray-500">2026</p>
               </div>
               <div>
+              <h4 className="text-base font-light text-gray-900">Anatomy of Isolation</h4>
+                <p className="text-xs text-gray-600">Culturally Arts Collective, virtual exhibition and publication</p>
+                <p className="text-xs text-gray-500">2026</p>
+              </div>
+              <div>
                 <h4 className="text-base font-light text-gray-900">Year End Show! 2023</h4>
                 <p className="text-xs text-gray-600">University of Illinois Chicago, Chicago</p>
                 <p className="text-xs text-gray-500">2023</p>
